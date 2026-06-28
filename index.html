@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Roastery Lucknow | Community & Coffee Quests</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "primary-container": "#5d3a1a",
+              "surface-container-low": "#f5f3ee",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#d6a47c",
+              "inverse-surface": "#30312e",
+              "on-surface": "#1b1c19",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "inverse-primary": "#f0bc92",
+              "primary": "#432406",
+              "tertiary-fixed": "#d5e8cf",
+              "on-tertiary-fixed": "#101f10",
+              "on-tertiary-container": "#a1b39d",
+              "on-primary-fixed-variant": "#623f1e",
+              "on-tertiary-fixed-variant": "#3b4b39",
+              "on-secondary": "#ffffff",
+              "on-background": "#1b1c19",
+              "tertiary-fixed-dim": "#b9ccb4",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#50453c",
+              "surface-container": "#f0eee9",
+              "secondary-fixed-dim": "#ffb59b",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#ffdcc2",
+              "surface-variant": "#e4e2dd",
+              "on-primary-fixed": "#2e1500",
+              "outline-variant": "#d4c3b8",
+              "on-secondary-fixed": "#380d00",
+              "surface": "#fbf9f4",
+              "secondary-fixed": "#ffdbcf",
+              "tertiary-container": "#364634",
+              "tertiary": "#20301f",
+              "outline": "#82746b",
+              "on-secondary-fixed-variant": "#763217",
+              "surface-tint": "#7d5633",
+              "surface-dim": "#dbdad5",
+              "surface-container-highest": "#e4e2dd",
+              "surface-container-high": "#eae8e3",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#f2f1ec",
+              "error-container": "#ffdad6",
+              "primary-fixed-dim": "#f0bc92",
+              "background": "#fbf9f4",
+              "secondary": "#94492c",
+              "on-secondary-container": "#773318",
+              "secondary-container": "#fe9d7a",
+              "surface-bright": "#fbf9f4"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "gutter": "12px",
+              "stack-sm": "8px",
+              "unit": "4px",
+              "stack-lg": "32px",
+              "stack-md": "16px",
+              "container-padding": "20px"
+            },
+            "fontFamily": {
+              "body-sm": ["Plus Jakarta Sans"],
+              "headline-md": ["Libre Caslon Text"],
+              "headline-lg-mobile": ["Libre Caslon Text"],
+              "body-md": ["Plus Jakarta Sans"],
+              "label-bold": ["Plus Jakarta Sans"],
+              "headline-lg": ["Libre Caslon Text"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "label-md": ["Plus Jakarta Sans"],
+              "headline-xl": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+              "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+              "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+              "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}],
+              "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+              "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+              "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+              "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+              "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+              "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .paper-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+        }
+        .grain-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/1999/xlink'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+        .mask-gradient {
+            mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+        }
+        .journal-border {
+            border: 1px solid rgba(130, 116, 107, 0.2);
+        }
+        .custom-scrollbar::-webkit-scrollbar, ::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb, ::-webkit-scrollbar-thumb {
+            background: #d4c3b8;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fbf9f4;
+        }
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed relative overflow-x-hidden">
+<div class="grain-overlay fixed inset-0 z-[100]"></div>
+
+<!-- Shared Top Navigation Header -->
+<header class="w-full top-0 sticky z-50 bg-surface dark:bg-surface-dim flex justify-between items-center px-container-padding py-stack-sm shadow-sm transition-all duration-300" id="main-header">
+    <div class="flex items-center gap-4">
+        <button class="text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors p-2 rounded-full active:scale-95 duration-200">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+        <h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed tracking-tight">Roastery Lucknow</h1>
+    </div>
+    <div class="flex items-center gap-2">
+        <button class="text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors p-2 rounded-full active:scale-95 duration-200">
+            <span class="material-symbols-outlined">shopping_bag</span>
+        </button>
+    </div>
+</header>
+
+<main class="max-w-4xl mx-auto px-container-padding pb-32 pt-stack-md space-y-16">
+
+    <!-- Section 1: Community Spotlight Hero -->
+    <section>
+        <div class="relative w-full h-[618px] rounded-xl overflow-hidden group shadow-md">
+            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic, high-angle wide shot of a master coffee roaster in Lucknow, working with a vintage red coffee roasting machine inside a rustic brick industrial space." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjvIoCZpVkqVlUR-dSkl0vwJunUaWU17CWDRXTP534QD3cRybVBFgNW-5wXajYAL9hFVBOqewxIaj24kAzhCoIJEq2SXGL5cKbyDYC703XH5HCBSO2cIHr2Sefv4PRfU73xDYBAcAo6hO81a10KFY58JvjpEyrQYV4kDR2yTkRjyVDXS0fI2Htk3Yq9e1d_PHwXOntwbpHsTiSqysUpuJm0_CxCzd4MJCoLOxWKSSwt8tvtOu5v7tOiwBzoIjodlLDEyVSrNHqHdYc')"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-8 w-full md:w-2/3">
+                <span class="inline-block px-3 py-1 bg-secondary text-on-secondary rounded-full font-label-bold text-label-bold mb-4">COMMUNITY SPOTLIGHT</span>
+                <h2 class="font-headline-xl text-headline-xl text-surface mb-4 leading-tight">Reviving the Art of the Slow Pour in Hazratganj</h2>
+                <p class="font-body-lg text-body-lg text-surface-variant max-w-xl">Meet Arjun, the local artisan bridging the gap between traditional Nawabi hospitality and modern specialty coffee culture.</p>
+                <button class="mt-8 px-8 py-3 bg-primary-fixed text-on-primary-fixed font-label-bold text-label-bold uppercase tracking-wider rounded-lg active:scale-95 transition-all">Read the Narrative</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Coffee Quests Journal Header & Active Progress -->
+    <section class="space-y-6">
+        <div class="flex justify-between items-end border-b border-outline-variant pb-stack-sm">
+            <div>
+                <span class="font-label-bold text-label-bold text-secondary tracking-widest">CURATED TRAILS</span>
+                <h2 class="font-headline-xl text-headline-xl text-primary mt-1">Coffee Quests</h2>
+            </div>
+            <div class="text-right hidden md:block">
+                <span class="font-label-md text-label-md text-outline italic">Vol. 04 / Lucknow Origin</span>
+            </div>
+        </div>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed opacity-80">
+            Embark on a sensory journey through Lucknow's finest specialty roasters. Each trail is a curated map of aromatics, techniques, and heritage.
+        </p>
+
+        <!-- Current Quest Progress Box -->
+        <div class="bg-surface-container-low rounded-xl p-stack-md journal-border shadow-sm overflow-hidden relative mt-6">
+            <div class="absolute top-0 right-0 p-4 opacity-10">
+                <span class="material-symbols-outlined text-[80px]">coffee_maker</span>
+            </div>
+            <div class="relative z-10">
+                <div class="flex items-center gap-2 mb-stack-sm">
+                    <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                    <span class="font-label-bold text-label-bold text-secondary uppercase tracking-widest">Active Discovery</span>
+                </div>
+                <h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2">The Gomti Nagar Trail</h3>
+                <div class="flex justify-between text-body-sm text-on-surface-variant mb-4 font-label-md">
+                    <span>3 of 7 Roasteries Visited</span>
+                    <span>42% Mastery</span>
+                </div>
+                <!-- Custom Progress Tracker -->
+                <div class="relative h-12 w-full flex items-center justify-between mb-stack-md">
+                    <div class="absolute h-0.5 w-full bg-outline-variant top-1/2 -translate-y-1/2"></div>
+                    <div class="absolute h-0.5 bg-primary top-1/2 -translate-y-1/2 transition-all duration-1000 ease-out" style="width: 42%;"></div>
+                    <!-- Progress Nodes -->
+                    <div class="relative z-10 w-6 h-6 rounded-full bg-primary flex items-center justify-center text-[12px] text-on-primary">1</div>
+                    <div class="relative z-10 w-6 h-6 rounded-full bg-primary flex items-center justify-center text-[12px] text-on-primary">2</div>
+                    <div class="relative z-10 w-6 h-6 rounded-full bg-primary flex items-center justify-center text-[12px] text-on-primary">3</div>
+                    <div class="relative z-10 w-4 h-4 rounded-full bg-surface-container border-2 border-outline-variant"></div>
+                    <div class="relative z-10 w-4 h-4 rounded-full bg-surface-container border-2 border-outline-variant"></div>
+                    <div class="relative z-10 w-8 h-8 rounded-full bg-surface-container border-2 border-primary flex items-center justify-center">
+                        <span class="material-symbols-outlined text-[16px] text-primary">emoji_events</span>
+                    </div>
+                </div>
+                <div class="flex gap-stack-sm">
+                    <button class="bg-primary text-on-primary px-stack-md py-stack-sm rounded-lg font-label-bold text-label-bold hover:bg-primary-container transition-all active:scale-95">
+                        CONTINUE QUEST
+                    </button>
+                    <button class="border border-outline text-primary px-stack-md py-stack-sm rounded-lg font-label-bold text-label-bold hover:bg-surface-container-high transition-all">
+                        VIEW MAP
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Shared Discussions & Quests Bento Grid -->
+    <section>
+        <div class="flex justify-between items-baseline mb-stack-md border-b border-outline-variant pb-stack-sm">
+            <h3 class="font-headline-lg text-headline-lg text-primary">Recent Conversations</h3>
+            <a class="text-secondary font-label-bold text-label-bold flex items-center gap-1 hover:underline" href="#">VIEW ALL FORUMS <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Large Feature Discussion Block -->
+            <div class="md:col-span-2 bg-surface-container p-8 rounded-xl shadow-[0_4px_12px_rgba(93,58,26,0.06)] flex flex-col justify-between group cursor-pointer hover:bg-surface-container-high transition-colors">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold">SM</div>
+                        <div>
+                            <p class="font-label-bold text-label-bold text-on-surface">Sana Mirza</p>
+                            <p class="text-xs text-on-surface-variant">2 hours ago in #BrewMethods</p>
+                        </div>
+                    </div>
+                    <h4 class="font-headline-md text-headline-md text-primary mb-4">"The debate: Does the local terracotta 'Kulhad' affect the acidity of a light roast?"</h4>
+                    <p class="text-on-surface-variant font-body-md line-clamp-3">I've been experimenting with serving our Ethiopian Yirgacheffe in traditional Lucknowi terracotta cups. Does the porosity actually pull out the bright notes, or is it just psychological heritage? Let's discuss the science of vessel material...</p>
+                </div>
+                <div class="mt-8 flex items-center gap-6">
+                    <span class="flex items-center gap-1 text-on-surface-variant font-label-md"><span class="material-symbols-outlined text-[18px]">forum</span> 48 comments</span>
+                    <span class="flex items-center gap-1 text-on-surface-variant font-label-md"><span class="material-symbols-outlined text-[18px]">favorite</span> 124 likes</span>
+                </div>
+            </div>
+
+            <!-- Contextual Quick Updates -->
+            <div class="flex flex-col gap-6">
+                <div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant hover:border-primary transition-all cursor-pointer">
+                    <span class="text-secondary font-label-bold text-[10px] tracking-widest uppercase mb-2 block">QUICK QUESTION</span>
+                    <h5 class="font-body-lg font-bold text-primary mb-2">Best water filtration for Lucknow's hard water?</h5>
+                    <div class="flex -space-x-2">
+                        <div class="w-6 h-6 rounded-full border-2 border-surface bg-slate-300"></div>
+                        <div class="w-6 h-6 rounded-full border-2 border-surface bg-slate-400"></div>
+                        <div class="w-6 h-6 rounded-full border-2 border-surface bg-slate-500"></div>
+                        <span class="pl-4 text-[10px] text-on-surface-variant self-center">+12 replies</span>
+                    </div>
+                </div>
+                <div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant hover:border-primary transition-all cursor-pointer">
+                    <span class="text-secondary font-label-bold text-[10px] tracking-widest uppercase mb-2 block">BEANS REVIEW</span>
+                    <h5 class="font-body-lg font-bold text-primary mb-2">Monsooned Malabar: Notes of nostalgia and spice.</h5>
+                    <div class="flex items-center gap-1 text-secondary">
+                        <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Quests Secondary Bento Grid Map -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+        <!-- Quest Card 1: Large Featured -->
+        <div class="md:col-span-2 group relative overflow-hidden rounded-xl bg-surface-container-highest cursor-pointer journal-border transition-all hover:shadow-lg">
+            <div class="aspect-[16/9] w-full overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="An atmospheric, low-key close-up of dark roasted coffee beans being poured into a hand-carved wooden bowl." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrMELNtb7pIJrR0stM1tpdXTSwn5f4kTCAOFeOu767jEFaW4L_A2COV-xItJCDoQzsyeKvh_lSQ13Hflk1w0JSyly91pFu9DIfxSELMlwpi6_bOmNhTQeuETwpQ6kNQmnSsvLYT60L2FRDq5JWUNREsUFsIMAmYanMJthMgat0NMS7f3pb00QJYIVir_6GhTQpjZ6O8uecFF85CHcG42v8ZeGDTbV0t4ut3hj07lqCKJfeH-a12_wVWW1mDVWPFJ0dk0kIdK_FAQ14')"></div>
+            </div>
+            <div class="absolute top-4 left-4 flex gap-2">
+                <span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-label-md font-label-bold">LEGENDARY</span>
+            </div>
+            <div class="p-stack-md bg-surface-container-lowest/90 backdrop-blur-sm -mt-12 relative mx-4 mb-4 rounded-lg shadow-sm border border-outline-variant/30">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="font-headline-md text-headline-md text-primary">The Ancestral Roast</h4>
+                        <p class="text-body-sm text-on-surface-variant italic">Explore the hidden wood-fired roasters of Old Lucknow</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span class="font-headline-md text-secondary">₹₹</span>
+                        <span class="text-[10px] font-label-bold text-outline">COST</span>
+                    </div>
+                </div>
+                <div class="mt-4 flex items-center justify-between border-t border-outline-variant/20 pt-4">
+                    <div class="flex -space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary-fixed border-2 border-surface flex items-center justify-center text-[10px] font-bold">JD</div>
+                        <div class="w-8 h-8 rounded-full bg-secondary-fixed border-2 border-surface flex items-center justify-center text-[10px] font-bold">AK</div>
+                        <div class="w-8 h-8 rounded-full bg-tertiary-fixed border-2 border-surface flex items-center justify-center text-[10px] font-bold">+12</div>
+                    </div>
+                    <div class="flex items-center gap-1 text-tertiary">
+                        <span class="material-symbols-outlined text-[18px]">verified</span>
+                        <span class="text-label-md font-label-bold">850 XP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quest Card 2: Technique Master -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden journal-border cursor-pointer transition-all hover:translate-y-[-4px]">
+            <div class="aspect-square relative">
+                <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A cinematic, split-frame image showing three different professional coffee brewing methods." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwvPkoF1xJaCUHUp8LxCFA31B7K2gc5tXQ4UQTVTmc31R2VHOFB0S2uTb44Ym7583a43HP3idvjLgIOBtHVxmJzuJRmTFbMrMQorxMVHhBme7b2mwJ6tGsiB7yLnA1aEtgwXvg018K5ucaO0F-bo8lrXWvoo8ycsOMxLvfmffyyo45xLa8WyzQBRsTQDgBSz6RZD21WPiTynCDTGij6gLOQejzfzDgj4MPviUEsnHUsmYjlFYEiinwe5LpkNHoRn2YCyEDcbiUud8X"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 left-4">
+                    <h4 class="font-headline-md text-white">Technique Master</h4>
+                    <p class="text-white/80 text-body-sm">4 Specialty Brew Methods</p>
+                </div>
+            </div>
+            <div class="p-stack-md flex justify-between items-center bg-surface-container-low">
+                <span class="text-label-bold text-secondary">CURATED</span>
+                <span class="material-symbols-outlined text-outline">arrow_forward</span>
+            </div>
+        </div>
+
+        <!-- Quest Card 3: Seasonal/Limited -->
+        <div class="group bg-surface-container-lowest rounded-xl overflow-hidden border-2 border-secondary/20 relative cursor-pointer">
+            <div class="absolute top-0 right-0 z-10 bg-secondary text-on-secondary px-3 py-1 font-label-bold text-[10px] tracking-tighter rounded-bl-xl">
+                LIMITED TIME
+            </div>
+            <div class="p-stack-md h-full flex flex-col justify-between">
+                <div>
+                    <span class="material-symbols-outlined text-secondary text-[32px] mb-2">flare</span>
+                    <h4 class="font-headline-md text-primary leading-tight">Monsoon Malabar<br/>Expedition</h4>
+                    <p class="text-body-sm text-on-surface-variant mt-2">A limited sensory path through aged monsoon roasts.</p>
+                </div>
+                <div class="mt-stack-md">
+                    <div class="bg-surface-container-high rounded-full h-1 w-full overflow-hidden">
+                        <div class="bg-secondary h-full w-[20%]"></div>
+                    </div>
+                    <div class="flex justify-between items-center mt-2">
+                        <span class="text-[10px] font-label-bold text-outline uppercase tracking-widest">Expires in 2d</span>
+                        <span class="text-label-bold text-primary">START</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Field Medals & Achievements -->
+    <section>
+        <div class="flex items-center gap-4 mb-stack-md">
+            <h3 class="font-headline-md text-primary shrink-0">Field Medals</h3>
+            <div class="h-[1px] w-full bg-outline-variant"></div>
+        </div>
+        <div class="flex gap-stack-md overflow-x-auto pb-4 -mx-container-padding px-container-padding snap-x no-scrollbar custom-scrollbar">
+            <!-- Badge 1 -->
+            <div class="snap-center shrink-0 w-32 flex flex-col items-center group">
+                <div class="w-24 h-24 rounded-full bg-surface-container border-2 border-outline-variant flex items-center justify-center mb-2 group-hover:scale-110 transition-transform relative">
+                    <div class="absolute inset-2 border border-dashed border-outline-variant rounded-full"></div>
+                    <span class="material-symbols-outlined text-[40px] text-outline opacity-40">lock</span>
+                </div>
+                <span class="text-label-md font-label-bold text-outline text-center">First Bloom</span>
+            </div>
+            <!-- Badge 2 (Achieved) -->
+            <div class="snap-center shrink-0 w-32 flex flex-col items-center group">
+                <div class="w-24 h-24 rounded-full bg-primary-fixed-dim border-4 border-primary flex items-center justify-center mb-2 shadow-md relative overflow-hidden group-hover:rotate-12 transition-all">
+                    <div class="absolute inset-0 opacity-10 bg-black mix-blend-overlay"></div>
+                    <span class="material-symbols-outlined text-[40px] text-primary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                </div>
+                <span class="text-label-md font-label-bold text-primary text-center">Gomti Guru</span>
+                <span class="text-[10px] text-secondary font-label-bold">JUL '23</span>
+            </div>
+            <!-- Badge 3 -->
+            <div class="snap-center shrink-0 w-32 flex flex-col items-center group">
+                <div class="w-24 h-24 rounded-full bg-tertiary-fixed-dim border-4 border-tertiary flex items-center justify-center mb-2 shadow-md relative group-hover:-rotate-12 transition-all">
+                    <span class="material-symbols-outlined text-[40px] text-tertiary" style="font-variation-settings: 'FILL' 1;">eco</span>
+                </div>
+                <span class="text-label-md font-label-bold text-primary text-center">Bean Steward</span>
+                <span class="text-[10px] text-secondary font-label-bold">SEP '23</span>
+            </div>
+            <!-- Badge 4 -->
+            <div class="snap-center shrink-0 w-32 flex flex-col items-center group">
+                <div class="w-24 h-24 rounded-full bg-surface-container border-2 border-outline-variant flex items-center justify-center mb-2 opacity-30">
+                    <span class="material-symbols-outlined text-[40px]">palette</span>
+                </div>
+                <span class="text-label-md font-label-bold text-outline text-center">Aromatic Artist</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Taste Profiles Discovered -->
+    <section class="p-stack-md bg-surface-container-lowest rounded-xl journal-border">
+        <h4 class="font-label-bold text-label-bold text-outline uppercase tracking-widest mb-4">Taste Profiles Discovered</h4>
+        <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md flex items-center gap-1">
+                <span class="material-symbols-outlined text-[16px]">coffee</span> FRUITY
+            </span>
+            <span class="px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md flex items-center gap-1 border border-outline-variant">
+                <span class="material-symbols-outlined text-[16px]">nutrition</span> NUTTY
+            </span>
+            <span class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md flex items-center gap-1">
+                <span class="material-symbols-outlined text-[16px]">cookie</span> CHOCOLATEY
+            </span>
+            <span class="px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md flex items-center gap-1 border border-outline-variant">
+                <span class="material-symbols-outlined text-[16px]">bakery_dining</span> SPICY
+            </span>
+        </div>
+    </section>
+
+</main>
+</body>
+</html>
